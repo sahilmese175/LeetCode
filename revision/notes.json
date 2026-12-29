@@ -1,0 +1,228 @@
+{
+ "topics": [
+  "Array",
+  "String",
+  "Matrix",
+  "Binary Search",
+  "Stack",
+  "Queue",
+  "Dynamic Programming",
+  "Math",
+  "Database (SQL)"
+ ],
+ "problems": {
+  "1": {
+   "topic": "Array",
+   "idea": "Look up `target - x` in a map before storing `x`",
+   "time": "O(n) avg",
+   "space": "O(n)"
+  },
+  "3": {
+   "topic": "String",
+   "idea": "Grow right; shrink left until the duplicate is gone",
+   "time": "O(n) avg",
+   "space": "O(k)"
+  },
+  "15": {
+   "topic": "Array",
+   "idea": "Sort, fix one, move two pointers inward, skip duplicates",
+   "time": "O(n²)",
+   "space": "O(1) extra"
+  },
+  "18": {
+   "topic": "Array",
+   "idea": "Sort, fix two, two pointers; use `long long` for the sum",
+   "time": "O(n³)",
+   "space": "O(1) extra"
+  },
+  "26": {
+   "topic": "Array",
+   "idea": "Slow pointer marks the last unique value",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "75": {
+   "topic": "Array",
+   "idea": "Dutch National Flag: `low`, `mid`, `high`",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "189": {
+   "topic": "Array",
+   "idea": "Reverse all, then the first k, then the rest (`k %= n`)",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "283": {
+   "topic": "Array",
+   "idea": "Find the first zero, swap later non-zeros into it",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "2149": {
+   "topic": "Array",
+   "idea": "Positives go to even indices, negatives to odd",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "53": {
+   "topic": "Array",
+   "idea": "Kadane: reset the running sum when it drops below 0",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "169": {
+   "topic": "Array",
+   "idea": "Boyer-Moore voting, then verify the candidate",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "268": {
+   "topic": "Array",
+   "idea": "XOR all indices and values; pairs cancel",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "485": {
+   "topic": "Array",
+   "idea": "Current streak and best streak; reset on 0",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "48": {
+   "topic": "Matrix",
+   "idea": "Transpose, then reverse every row",
+   "time": "O(n²)",
+   "space": "O(1)"
+  },
+  "73": {
+   "topic": "Matrix",
+   "idea": "Use first row and column as markers, plus `col0`",
+   "time": "O(mn)",
+   "space": "O(1)"
+  },
+  "118": {
+   "topic": "Matrix",
+   "idea": "Build each row as nCr: `ans = ans*(row-col)/col`",
+   "time": "O(n²)",
+   "space": "O(1) extra"
+  },
+  "119": {
+   "topic": "Matrix",
+   "idea": "One row of nCr values, built left to right",
+   "time": "O(n)",
+   "space": "O(1) extra"
+  },
+  "35": {
+   "topic": "Binary Search",
+   "idea": "Lower bound: when the loop ends, `low` is the answer",
+   "time": "O(log n)",
+   "space": "O(1)"
+  },
+  "704": {
+   "topic": "Binary Search",
+   "idea": "Classic `low <= high`; compare with `mid`",
+   "time": "O(log n)",
+   "space": "O(1)"
+  },
+  "20": {
+   "topic": "Stack",
+   "idea": "Push openers; each closer must match the top",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "150": {
+   "topic": "Stack",
+   "idea": "Push numbers; on an operator pop `b`, then `a`",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "224": {
+   "topic": "Stack",
+   "idea": "On `(` save result and sign; on `)` combine them",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "682": {
+   "topic": "Stack",
+   "idea": "Hand-made linked-list stack of scores",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
+  "225": {
+   "topic": "Queue",
+   "idea": "Push into q2, drain q1 behind it, swap",
+   "time": "push O(n), pop O(1)",
+   "space": "O(n)"
+  },
+  "232": {
+   "topic": "Queue",
+   "idea": "Refill the out-stack only when it is empty",
+   "time": "amortized O(1)",
+   "space": "O(n)"
+  },
+  "622": {
+   "topic": "Queue",
+   "idea": "Wrap indices with `% capacity` and keep a count",
+   "time": "O(1) per op",
+   "space": "O(k)"
+  },
+  "1700": {
+   "topic": "Queue",
+   "idea": "Simulate; stop once everyone left has refused",
+   "time": "O(n²) worst",
+   "space": "O(n)"
+  },
+  "2073": {
+   "topic": "Queue",
+   "idea": "Up to k: `min(t[i], t[k])`; after k: `min(t[i], t[k]-1)`",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "70": {
+   "topic": "Dynamic Programming",
+   "idea": "Fibonacci with two variables",
+   "time": "O(n)",
+   "space": "O(1)"
+  },
+  "9": {
+   "topic": "Math",
+   "idea": "Reverse the number and compare; negatives fail",
+   "time": "O(log x)",
+   "space": "O(1)"
+  },
+  "175": {
+   "topic": "Database (SQL)",
+   "idea": "`LEFT JOIN` keeps people without an address",
+   "time": "",
+   "space": ""
+  },
+  "176": {
+   "topic": "Database (SQL)",
+   "idea": "`MAX` of salaries below the overall `MAX`",
+   "time": "",
+   "space": ""
+  },
+  "181": {
+   "topic": "Database (SQL)",
+   "idea": "Self join employee to manager",
+   "time": "",
+   "space": ""
+  },
+  "184": {
+   "topic": "Database (SQL)",
+   "idea": "Correlated subquery for each department's max",
+   "time": "",
+   "space": ""
+  },
+  "570": {
+   "topic": "Database (SQL)",
+   "idea": "Self join, `GROUP BY` manager, `HAVING COUNT(*) >= 5`",
+   "time": "",
+   "space": ""
+  }
+ },
+ "difficulty": {
+  "704": "Easy"
+ }
+}
