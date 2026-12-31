@@ -1,7 +1,7 @@
 <!-- REVISION:START -->
 # 🧠 LeetCode Revision Notebook
 
-**35 solved** · 🟢 20 Easy · 🟡 14 Medium · 🔴 1 Hard
+**36 solved** · 🟢 21 Easy · 🟡 14 Medium · 🔴 1 Hard
 
 **How to revise:** pick a problem, say the approach and complexity out loud, then click *reveal* to check. Open the code only after that.
 
@@ -18,6 +18,7 @@
 | [Dynamic Programming](#dynamic-programming) | 1 |
 | [Math](#math) | 1 |
 | [Database (SQL)](#database-sql) | 5 |
+| [Unsorted](#unsorted) | 1 |
 
 ## Array
 
@@ -98,5 +99,11 @@
 | 181 | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 🟢 Easy | <details><summary>reveal</summary>Self join employee to manager</details> | [view](0181-employees-earning-more-than-their-managers/0181-employees-earning-more-than-their-managers.sql) |
 | 184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | 🟡 Medium | <details><summary>reveal</summary>Correlated subquery for each department's max</details> | [view](0184-department-highest-salary/0184-department-highest-salary.sql) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | 🟡 Medium | <details><summary>reveal</summary>Self join, `GROUP BY` manager, `HAVING COUNT(*) >= 5`</details> | [view](0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.sql) |
+
+## Unsorted
+
+| # | Problem | Level | Approach | Code |
+|--:|---|---|---|---|
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | _add in notes.json_ | [view](0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp) |
 
 <!-- REVISION:END -->
