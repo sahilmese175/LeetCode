@@ -12,6 +12,12 @@
   "Tree"
  ],
  "problems": {
+    "145": {
+   "topic": "Tree",
+   "idea": "Two stacks: visit root, right, left into the second stack, then pop it to get left, right, root",
+   "time": "O(n)",
+   "space": "O(n)"
+  },
     "144": {
    "topic": "Tree",
    "idea": "Pop a node and record it, then push right before left so left is processed first",
