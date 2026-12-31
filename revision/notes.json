@@ -11,6 +11,12 @@
   "Database (SQL)"
  ],
  "problems": {
+    "144": {
+   "topic": "Tree",
+   "idea": "Pop a node and record it, then push right before left so left is processed first",
+   "time": "O(n)",
+   "space": "O(h), where h is tree height"
+  },
     "94": {
    "topic": "Binary Tree",
    "idea": "Push nodes while going left; then pop, record the value and move right",
