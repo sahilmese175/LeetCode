@@ -39,7 +39,7 @@ link = lambda q: f"[{q['title']}](https://leetcode.com/problems/{q['slug']}/)"
 groups = {}
 for n, q in sorted(found.items()):
     groups.setdefault(notes["problems"].get(str(n), {}).get("topic", "Unsorted"), []).append(q)
-order = [g for g in notes["topics"] + ["Unsorted"] if g in groups]
+order = [g for g in dict.fromkeys(notes["topics"] + sorted(groups)) if g in groups and g != "Unsorted"] + ["Unsorted"] * ("Unsorted" in groups)
 anchor = lambda g: re.sub(r"[^a-z0-9 -]", "", g.lower()).replace(" ", "-")
 
 count = lambda level: sum(q["level"] == level for q in found.values())
