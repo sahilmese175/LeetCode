@@ -11,6 +11,12 @@
   "Database (SQL)"
  ],
  "problems": {
+    "94": {
+   "topic": "Binary Tree",
+   "idea": "Push nodes while going left; then pop, record the value and move right",
+   "time": "O(n)",
+   "space": "O(h), where h is tree height"
+  },
   "1": {
    "topic": "Array",
    "idea": "Look up `target - x` in a map before storing `x`",
