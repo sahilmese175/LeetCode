@@ -1,7 +1,7 @@
 <!-- REVISION:START -->
 # 🧠 LeetCode Revision Notebook
 
-**37 solved** · 🟢 22 Easy · 🟡 14 Medium · 🔴 1 Hard
+**38 solved** · 🟢 23 Easy · 🟡 14 Medium · 🔴 1 Hard
 
 **How to revise:** pick a problem, say the approach and complexity out loud, then click *reveal* to check. Open the code only after that.
 
@@ -19,6 +19,7 @@
 | [Math](#math) | 1 |
 | [Database (SQL)](#database-sql) | 5 |
 | [Tree](#tree) | 2 |
+| [Unsorted](#unsorted) | 1 |
 
 ## Array
 
@@ -106,5 +107,11 @@
 |--:|---|---|---|---|
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | <details><summary>reveal</summary>Push nodes while going left; then pop, record the value and move right<br>Time O(n), space O(h), where h is tree height</details> | [view](0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp) |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy | <details><summary>reveal</summary>Pop a node and record it, then push right before left so left is processed first<br>Time O(n), space O(h), where h is tree height</details> | [view](0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.cpp) |
+
+## Unsorted
+
+| # | Problem | Level | Approach | Code |
+|--:|---|---|---|---|
+| 145 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | 🟢 Easy | _add in notes.json_ | [view](0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.cpp) |
 
 <!-- REVISION:END -->
