@@ -18,8 +18,7 @@
 | [Dynamic Programming](#dynamic-programming) | 1 |
 | [Math](#math) | 1 |
 | [Database (SQL)](#database-sql) | 5 |
-| [Binary Tree](#binary-tree) | 1 |
-| [Tree](#tree) | 1 |
+| [Tree](#tree) | 2 |
 
 ## Array
 
@@ -101,16 +100,11 @@
 | 184 | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | 🟡 Medium | <details><summary>reveal</summary>Correlated subquery for each department's max</details> | [view](0184-department-highest-salary/0184-department-highest-salary.sql) |
 | 570 | [Managers with at Least 5 Direct Reports](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/) | 🟡 Medium | <details><summary>reveal</summary>Self join, `GROUP BY` manager, `HAVING COUNT(*) >= 5`</details> | [view](0570-managers-with-at-least-5-direct-reports/0570-managers-with-at-least-5-direct-reports.sql) |
 
-## Binary Tree
-
-| # | Problem | Level | Approach | Code |
-|--:|---|---|---|---|
-| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | <details><summary>reveal</summary>Push nodes while going left; then pop, record the value and move right<br>Time O(n), space O(h), where h is tree height</details> | [view](0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp) |
-
 ## Tree
 
 | # | Problem | Level | Approach | Code |
 |--:|---|---|---|---|
+| 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | <details><summary>reveal</summary>Push nodes while going left; then pop, record the value and move right<br>Time O(n), space O(h), where h is tree height</details> | [view](0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.cpp) |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy | <details><summary>reveal</summary>Pop a node and record it, then push right before left so left is processed first<br>Time O(n), space O(h), where h is tree height</details> | [view](0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.cpp) |
 
 <!-- REVISION:END -->
